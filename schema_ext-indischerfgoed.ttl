@@ -29,6 +29,16 @@ schema:Painting rdfs:subClassOf pied:Afbeelding .
 schema:Drawing rdfs:subClassOf pied:Afbeelding .
 pied:ObjectPhotograph rdfs:subClassOf pied:Afbeelding .
 
+pied:Video a rdfs:Class ;
+	rdfs:label "Video"@nl ;
+	rdfs:subClassOf schema:CreativeWork ;
+	rdf:comment "Superclass of all collection objects with a video element."@en .
+
+schema:VideoObject rdfs:subClassOf pied:Video .
+schema:InterviewSegment rdfs:subClassOf pied:Video .
+schema:AudioObject rdfs:subClassOf pied:Video .
+
+
 ## More specific classes of schema:CreativeWork
 
 pied:Interview a rdfs:Class ;
