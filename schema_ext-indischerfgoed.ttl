@@ -19,6 +19,16 @@ pied:CommunityStory rdfs:subClassOf pied:Webpagina .
 pied:schema:LearningResource rdfs:subClassOf pied:Webpagina .
 skos:Concept rdfs:subClassOf pied:Webpagina . # hack to get all thesaurus content available as webpagina
 
+pied:Afbeelding a rdfs:Class ;
+	rdfs:label "Afbeelding"@nl ;
+	rdfs:subClassOf schema:CreativeWork ;
+	rdf:comment "Superclass of all collection objects with a visuel element."@en .
+
+schema:Photograph rdfs:subClassOf pied:Afbeelding .
+schema:Painting rdfs:subClassOf pied:Afbeelding .
+schema:Drawing rdfs:subClassOf pied:Afbeelding .
+pied:ObjectPhotograph rdfs:subClassOf pied:Afbeelding .
+
 ## More specific classes of schema:CreativeWork
 
 pied:Interview a rdfs:Class ;
