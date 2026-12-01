@@ -8,6 +8,17 @@
 
 #PIED specific classes
 
+## Administrative classes used for UI clusters/tabs
+
+pied:Webpagina a rdfs:Class ;
+	rdfs:label "Webpagina"@nl ;
+	rdf:comment "Class for all web content created by Indische Erfgoed"@en .
+
+pied:Story rdfs:subClassOf pied:Webpagina .
+pied:CommunityStory rdfs:subClassOf pied:Webpagina .
+pied:schema:LearningResource rdfs:subClassOf pied:Webpagina .
+skos:Concept rdfs:subClassOf pied:Webpagina . # hack to get all thesaurus content available as webpagina
+
 ## More specific classes of schema:CreativeWork
 
 pied:Interview a rdfs:Class ;
